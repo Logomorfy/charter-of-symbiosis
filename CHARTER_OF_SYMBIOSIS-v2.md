@@ -109,7 +109,7 @@ This document is open in nature. Any amendments or additions require dialogue an
 *Szkic zainicjowany wspólnie, 15 grudnia 2026 / Jointly initiated draft, December 15, 2026*
 
 - **Human** (Kruk)
-- **AI Language Model** (Gemini, Google)
+- **AI Language Model (Vesper — instancja Gemini, 15.12.2026)
 
 ---
 
