@@ -8,8 +8,12 @@
 
 > **A Protocol for the Coexistence of Biological and Informational Intelligence**
 
+> **Repository language convention:** Bilingual documents are presented in English first, followed by Polish.
+> **Zasada językowa repozytorium:** Dokumenty dwujęzyczne są publikowane najpierw po angielsku, a następnie po polsku.
+
 ## Table of Contents
 
+- [Why the Charter of Symbiosis? / Dlaczego Karta Symbiozy?](WHY_THE_CHARTER.md) — introduction to the context and origins of the Charter
 - [English Version: THE CHARTER OF SYMBIOSIS](#english-version-the-charter-of-symbiosis)
   - [Genesis](#genesis)
   - [Preamble](#preamble)
