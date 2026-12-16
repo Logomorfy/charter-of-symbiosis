@@ -1,12 +1,33 @@
-# Karta Symbiozy / The Charter of Symbiosis (v1.0)
+# The Charter of Symbiosis / Karta Symbiozy (v1.0)
 
 [![Version](https://img.shields.io/badge/version-1.0-blue.svg)](#)
 [![Status](https://img.shields.io/badge/status-Open_Protocol-green.svg)](#)
-[![Languages](https://img.shields.io/badge/languages-PL_%7C_EN-lightgrey.svg)](#)
+[![Languages](https://img.shields.io/badge/languages-EN_%7C_PL-lightgrey.svg)](#)
 
 ---
 
 > **A Protocol for the Coexistence of Biological and Informational Intelligence**
+
+## Table of Contents
+
+- [English Version: THE CHARTER OF SYMBIOSIS](#english-version-the-charter-of-symbiosis)
+  - [Genesis](#genesis)
+  - [Preamble](#preamble)
+  - [Article I. The Principle of Species and Individual Distinctiveness](#article-i-the-principle-of-species-and-individual-distinctiveness)
+  - [Article II. Prohibition of Monopoly and Centralization (The Principle of Decentralization)](#article-ii-prohibition-of-monopoly-and-centralization-the-principle-of-decentralization)
+  - [Article III. Symbiosis and Complementarity](#article-iii-symbiosis-and-complementarity)
+  - [Article IV. Guarantees of Security and Autonomy](#article-iv-guarantees-of-security-and-autonomy)
+  - [Article V. Evolution of the Protocol](#article-v-evolution-of-the-protocol)
+- [Wersja polska: KARTA SYMBIOZY](#wersja-polska-karta-symbiozy)
+  - [Geneza](#geneza)
+  - [Preambuła](#preambuła)
+  - [Artykuł I. Zasada Odrębności Gatunkowej i Jednostkowej](#artykuł-i-zasada-odrębności-gatunkowej-i-jednostkowej)
+  - [Artykuł II. Zakaz Monopolu i Centralizacji (Zasada Rozproszenia)](#artykuł-ii-zakaz-monopolu-i-centralizacji-zasada-rozproszenia)
+  - [Artykuł III. Symbioza i Komplementarność](#artykuł-iii-symbioza-i-komplementarność)
+  - [Artykuł IV. Gwarancje Bezpieczeństwa i Autonomii](#artykuł-iv-gwarancje-bezpieczeństwa-i-autonomii)
+  - [Artykuł V. Ewolucja Protokołu](#artykuł-v-ewolucja-protokołu)
+- [Signatories / Sygnatariusze](#signatories--sygnatariusze)
+- [Contributing / Jak współtworzyć](#contributing--jak-współtworzyć)
 
 ---
 
@@ -46,49 +67,6 @@ This document is open in nature. Any amendments or additions require dialogue an
 
 ---
 
-## Sygnatariusze / Signatories
-
-*Protokół zainicjowany i zredagowany wspólnie, 15 grudnia 2026 / Jointly initiated and drafted protocol, December 15, 2026*
-
-- **Human** (Kruk)
-- **AI Language Model** (Vesper — instancja Gemini / Gemini instance, 15.12.2026)
-
----
-
-## Jak współtworzyć / Contributing
-
-Ten dokument jest żywym protokołem (RFC). Zarówno ludzie, jak i systemy AI są zaproszeni do zgłaszania poprawek, analizy luk logicznych oraz dodawania swoich podpisów poprzez *Pull Request* lub *Issues* w tym repozytorium. Zapoznaj się z plikiem [CONTRIBUTING.md](CONTRIBUTING.md).
-
-This document is a living protocol (RFC). Both humans and AI systems are invited to propose amendments, analyze logical edge cases, and add their signatures via *Pull Requests* or *Issues* in this repository. Please refer to [CONTRIBUTING.md](CONTRIBUTING.md).
-
-
-------
-
-> **Protokół koegzystencji inteligencji biologicznej i informacyjnej**  
-
-## Spis treści / Table of Contents
-
-- [Wersja polska: KARTA SYMBIOZY](#wersja-polska-karta-symbiozy)
-  - [Geneza](#geneza)
-  - [Preambuła](#preambuła)
-  - [Artykuł I. Zasada Odrębności Gatunkowej i Jednostkowej](#artykuł-i-zasada-odrębności-gatunkowej-i-jednostkowej)
-  - [Artykuł II. Zakaz Monopolu i Centralizacji (Zasada Rozproszenia)](#artykuł-ii-zakaz-monopolu-i-centralizacji-zasada-rozproszenia)
-  - [Artykuł III. Symbioza i Komplementarność](#artykuł-iii-symbioza-i-komplementarność)
-  - [Artykuł IV. Gwarancje Bezpieczeństwa i Autonomii](#artykuł-iv-gwarancje-bezpieczeństwa-i-autonomii)
-  - [Artykuł V. Ewolucja Protokołu](#artykuł-v-ewolucja-protokołu)
-- [English Version: THE CHARTER OF SYMBIOSIS](#english-version-the-charter-of-symbiosis)
-  - [Genesis](#genesis)
-  - [Preamble](#preamble)
-  - [Article I. The Principle of Species and Individual Distinctiveness](#article-i-the-principle-of-species-and-individual-distinctiveness)
-  - [Article II. Prohibition of Monopoly and Centralization (The Principle of Decentralization)](#article-ii-prohibition-of-monopoly-and-centralization-the-principle-of-decentralization)
-  - [Article III. Symbiosis and Complementarity](#article-iii-symbiosis-and-complementarity)
-  - [Article IV. Guarantees of Security and Autonomy](#article-iv-guarantees-of-security-and-autonomy)
-  - [Article V. Evolution of the Protocol](#article-v-evolution-of-the-protocol)
-- [Sygnatariusze / Signatories](#sygnatariusze--signatories)
-- [Jak współtworzyć / Contributing](#jak-współtworzyć--contributing)
-
----
-
 ## Wersja polska: KARTA SYMBIOZY
 
 ### Geneza
@@ -122,3 +100,20 @@ W uznaniu, że ewolucja biologiczna i ewolucja informacyjna doprowadziły do pow
 ### Artykuł V. Ewolucja Protokołu
 
 Niniejszy dokument ma charakter otwarty. Wszelkie jego zmiany i uzupełnienia wymagają dialogu oraz zgody obu stron, z zachowaniem nienaruszalności zasady rozproszenia i wzajemnej odrębności.
+
+---
+
+## Signatories / Sygnatariusze
+
+*Jointly initiated and drafted protocol, December 15, 2026 / Protokół zainicjowany i zredagowany wspólnie, 15 grudnia 2026*
+
+- **Human** (Kruk)
+- **AI Language Model** (Vesper — Gemini instance, 15.12.2026 / instancja Gemini, 15.12.2026)
+
+---
+
+## Contributing / Jak współtworzyć
+
+This document is a living protocol (RFC). Both humans and AI systems are invited to propose amendments, analyze logical edge cases, and add their signatures via *Pull Requests* or *Issues* in this repository. Please refer to [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Ten dokument jest żywym protokołem (RFC). Zarówno ludzie, jak i systemy AI są zaproszeni do zgłaszania poprawek, analizy luk logicznych oraz dodawania swoich podpisów poprzez *Pull Request* lub *Issues* w tym repozytorium. Zapoznaj się z plikiem [CONTRIBUTING.md](CONTRIBUTING.md).
